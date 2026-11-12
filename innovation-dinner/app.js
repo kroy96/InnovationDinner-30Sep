@@ -114,9 +114,9 @@ function initAmbientStars() {
 function initCalendarIntegrations() {
   const eventDetails = {
     title: 'Hack2skill Innovation Dinner · Edition II (Bengaluru)',
-    description: 'By Private Invitation Only. Strictly curated dinner salon for 30–35 technology leaders, GCC heads, and enterprise CXOs.\n\nDate: Wednesday, 18th November 2026\nTime: 7:00 PM IST onwards\nVenue: Taj Yashwantpur, Bengaluru\nRSVP & Concierge: support@hack2skill.com',
+    description: 'By Private Invitation Only. Strictly curated dinner salon for 30–35 technology leaders, GCC heads, and enterprise CXOs.\n\nDate: Wednesday, 18th November 2026\nTime: 7:45 PM IST onwards\nVenue: Taj Yashwantpur, Bengaluru\nRSVP & Concierge: support@hack2skill.com',
     location: 'Taj Yashwantpur, 2275, Tumkur Rd, Yeshwanthpur Industrial Area, Phase 1, Yeswanthpur, Bengaluru, Karnataka 560022',
-    startUTC: '20261118T133000Z', // 7:00 PM IST on 18 Nov 2026 is 13:30 UTC
+    startUTC: '20261118T141500Z', // 7:45 PM IST on 18 Nov 2026 is 14:15 UTC
     endUTC: '20261118T173000Z',   // 11:00 PM IST is 17:30 UTC
   };
 
