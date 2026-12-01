@@ -1,5 +1,5 @@
 /**
- * Hack2skill Innovation Dinner (Bangalore Edition II)
+ * Hack2skill Innovation Dinner (Dubai · Edition III)
  * Client Interactivity, Calendar Integration & Ambient Motion
  */
 
@@ -113,11 +113,11 @@ function initAmbientStars() {
    -------------------------------------------------------------------------- */
 function initCalendarIntegrations() {
   const eventDetails = {
-    title: 'Hack2skill Innovation Dinner · Edition II (Bengaluru)',
-    description: 'By Private Invitation Only. Strictly curated dinner salon for 30–35 technology leaders, GCC heads, and enterprise CXOs.\n\nDate: Wednesday, 18th November 2026\nTime: 7:45 PM IST onwards\nVenue: Byg Brewski Brewing Company, Yeshwanthpur, Bengaluru\nGoogle Maps: https://maps.app.goo.gl/yXJvTqGcqndnwuTd7\nRSVP & Concierge: support@hack2skill.com',
-    location: 'Byg Brewski Brewing Company, Yeshwanthpur, Bengaluru, Karnataka (https://maps.app.goo.gl/yXJvTqGcqndnwuTd7)',
-    startUTC: '20261118T141500Z', // 7:45 PM IST on 18 Nov 2026 is 14:15 UTC
-    endUTC: '20261118T173000Z',   // 11:00 PM IST is 17:30 UTC
+    title: 'Hack2skill Innovation Dinner — Dubai (Edition III)',
+    description: 'An exclusive evening for enterprise cloud, AI, marketing, and GCC leaders during GITEX Global Week. Hosted by Hack2skill. Check your confirmation email for exact venue and arrival details.',
+    location: 'Dubai, UAE (Exact venue shared via confirmation email)',
+    startUTC: '20261210T143000Z', // 6:30 PM GST (UTC+4) on 10 Dec 2026 is 14:30 UTC
+    endUTC: '20261210T183000Z',   // 10:30 PM GST (UTC+4) is 18:30 UTC
   };
 
   // Google Calendar URL
@@ -126,6 +126,7 @@ function initCalendarIntegrations() {
     gcalUrl.searchParams.append('action', 'TEMPLATE');
     gcalUrl.searchParams.append('text', eventDetails.title);
     gcalUrl.searchParams.append('dates', `${eventDetails.startUTC}/${eventDetails.endUTC}`);
+    gcalUrl.searchParams.append('ctz', 'Asia/Dubai');
     gcalUrl.searchParams.append('details', eventDetails.description);
     gcalUrl.searchParams.append('location', eventDetails.location);
     window.open(gcalUrl.toString(), '_blank', 'noopener,noreferrer');
@@ -136,7 +137,7 @@ function initCalendarIntegrations() {
     const icsContent = [
       'BEGIN:VCALENDAR',
       'VERSION:2.0',
-      'PRODID:-//Hack2skill//Innovation Dinner BLR//EN',
+      'PRODID:-//Hack2skill//Innovation Dinner Dubai//EN',
       'CALSCALE:GREGORIAN',
       'METHOD:PUBLISH',
       'BEGIN:VEVENT',
@@ -154,7 +155,7 @@ function initCalendarIntegrations() {
     const blob = new Blob([icsContent], { type: 'text/calendar;charset=utf-8' });
     const link = document.createElement('a');
     link.href = window.URL.createObjectURL(blob);
-    link.setAttribute('download', 'Innovation-Dinner-Bangalore-18Nov2026.ics');
+    link.setAttribute('download', 'Innovation-Dinner-Dubai-10Dec2026.ics');
     document.body.appendChild(link);
     link.click();
     document.body.removeChild(link);
