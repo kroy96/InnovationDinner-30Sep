@@ -113,9 +113,9 @@ function initAmbientStars() {
    -------------------------------------------------------------------------- */
 function initCalendarIntegrations() {
   const eventDetails = {
-    title: 'Hack2skill Innovation Dinner — Dubai (Edition III)',
-    description: 'An exclusive evening for enterprise cloud, AI, marketing, and GCC leaders during GITEX Global Week. Hosted by Hack2skill. Check your confirmation email for exact venue and arrival details.',
-    location: 'Dubai, UAE (Exact venue shared via confirmation email)',
+    title: 'Hack2skill Innovation Dinner & AI Panel — Dubai (Edition III)',
+    description: 'An invite-only dinner and panel discussion for AI, tech, product, marketing, and GCC leaders during GITEX Global Week. Hosted by Hack2skill.',
+    location: 'Dubai, UAE (Venue details shared over email upon confirmation)',
     startUTC: '20261210T143000Z', // 6:30 PM GST (UTC+4) on 10 Dec 2026 is 14:30 UTC
     endUTC: '20261210T183000Z',   // 10:30 PM GST (UTC+4) is 18:30 UTC
   };
