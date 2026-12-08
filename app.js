@@ -113,9 +113,9 @@ function initAmbientStars() {
    -------------------------------------------------------------------------- */
 function initCalendarIntegrations() {
   const eventDetails = {
-    title: 'Hack2skill Innovation Dinner & AI Panel — Dubai (Edition III)',
-    description: 'An invite-only dinner and panel discussion for AI, tech, product, marketing, and GCC leaders during GITEX Global Week. Hosted by Hack2skill.',
-    location: 'Dubai, UAE (Venue details shared over email upon confirmation)',
+    title: 'Hack2skill Innovation Dinner — Dubai (Edition III)',
+    description: 'An invite-only dinner for tech-forward GCC leaders in AI, tech, product, and marketing, with fun conversations on how AI is changing the world. Hosted by Hack2skill during GITEX Global Week.',
+    location: 'Romeo Lane, Pullman Hotel, Floor 2, Marasi Drive, Business Bay, Dubai',
     startUTC: '20261210T143000Z', // 6:30 PM GST (UTC+4) on 10 Dec 2026 is 14:30 UTC
     endUTC: '20261210T183000Z',   // 10:30 PM GST (UTC+4) is 18:30 UTC
   };
